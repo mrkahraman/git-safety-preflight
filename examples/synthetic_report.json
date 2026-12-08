@@ -1,0 +1,25 @@
+{
+  "example_kind": "synthetic illustration \u2014 not live GitHub evidence",
+  "result": "LOCAL_PREFLIGHT_PASSED",
+  "push_authorized": false,
+  "network_requests": 0,
+  "observed": {
+    "repository_name": "demo-repo",
+    "current_branch": "feature/demo",
+    "head_commit": "0123456789abcdef0123456789abcdef01234567",
+    "working_tree": "CLEAN",
+    "worktree_count": 1
+  },
+  "approved_source_branch": "feature/demo",
+  "proposed_target_branch": "feature/demo",
+  "destination": "github.com/example-org/example-project",
+  "checks": {
+    "state_available": true,
+    "approved_source_branch": true,
+    "clean_worktree": true,
+    "target_allowed": true,
+    "approved_destination": true,
+    "approved_remote": true
+  },
+  "blockers": []
+}
